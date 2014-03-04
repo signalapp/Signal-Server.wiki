@@ -117,7 +117,7 @@ Authorization: Basic {basic_auth}
 PUT /v1/directory/tokens
 Authorization: Basic {basic_auth}
 {
-  "contacts": [{"{token}", "{token}", ..., "{token}"]
+  "contacts": [ "{token}", "{token}", ..., "{token}" ]
 }
 ```
 
