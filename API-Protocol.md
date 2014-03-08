@@ -95,7 +95,7 @@ Authorization: Basic {basic_auth}
          {
           keyId: {key_id},
           publicKey: "{public_key}",
-          identityKey: "{public_key}"
+          identityKey: "{identity_key}"
          },
          ...]
 }
