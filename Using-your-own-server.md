@@ -1,4 +1,5 @@
 * see also https://github.com/WhisperSystems/TextSecure-Server/issues/5
+* see also https://github.com/WhisperSystems/TextSecure/wiki/How-to-use-TextSecure-without-Google-Play-Store-and-using-your-own-TextSecure-server
 * The server code repository is [here](https://github.com/WhisperSystems/TextSecure-Server).
 
 To setup your own server a few things are required on your machine:
