@@ -18,5 +18,6 @@ Once the requirements are installed, continue with the following:
 3. cp config/sample.yml local.yml
 4. edit the local.yml with your details
 5. compile server with `mvn package`
-6. initialize database with `java -jar PATH-TO-JAR db migrate local.yml`
-7. start server with `java -jar PATH-TO-JAR server local.yml`
+6. initialize account database with `java -jar PATH-TO-JAR accountdb migrate local.yml`
+7. initialize message store with `java -jar PATH-TO-JAR messagedb migrate local.yml`
+8. start server with `java -jar PATH-TO-JAR server local.yml`
